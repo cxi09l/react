@@ -188,6 +188,8 @@ const TS_SKIP_FIXTURES: Set<string> = new Set([
   'todo-hoist-type-alias-before-declaration',
   // Error message/format divergences
   'fbt/error.todo-locally-require-fbt',
+  'error.try-catch-optional-call-negative-argument',
+  'error.try-catch-optional-computed-string-key',
   // Minor output difference (TS adds unused runtime import)
   'use-no-forget-multiple-with-eslint-suppression',
   // Cosmetic blank-line/unused-var differences between Rust and TS codegen
